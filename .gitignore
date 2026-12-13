@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 本地环境
+.venv/
+venv/
+env/
+models/
+logs/*
+!logs/.gitkeep
+*.log
+
+# 凭据与私有配置：绝不入库
+.env
+config.yaml
+
+# IDE / 工具
+.vscode/
+.idea/
+.workbuddy/
+.DS_Store
+Thumbs.db

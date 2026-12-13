@@ -1,0 +1,14 @@
+langchain-core==0.3.51
+pydantic==2.11.2
+langgraph==0.3.30
+langchain==0.3.23
+langchain-postgres==0.0.17
+langchain-experimental==0.3.4
+langchain-openai==0.3.12
+langchain-huggingface==0.1.2
+sentence-transformers==4.0.2
+langgraph-checkpoint-postgres==2.0.1
+loguru==0.7.3
+psycopg2-binary==2.9.11
+unstructured==0.17.2
+Markdown==3.7
